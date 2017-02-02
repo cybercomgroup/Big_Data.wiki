@@ -1,0 +1,30 @@
+# Big Data wiki
+
+## Cloudera and Docker
+
+### Installing Docker on Linux
+In Ubuntu `$ sudo apt-get install docker.io` will install docker.  
+In Red Hat `$ yum install -y docker.io` is the equivalent but I have not tried it,
+read [this](https://docs.docker.com/engine/installation/linux/rhel/) insted.
+
+Docker should now be installed. `$ sudo docker run hello-world` should be able to pull an image and run it. (In at least Ubuntu, docker always need _sudo_.) If that does not happen please reinstall docker using [this](https://docs.docker.com/engine/installation/linux/) page for your corresponding Linux Distro.
+
+### Installing Cloudera using Docker
+Since I've only installed Cloudera and Docker using Ubuntu, this will follow ubuntu. Just translate to your distros equivalent and it should work fine.
+
+Firstly we need to get the cloudera docker image using `$ sudo docker pull cloudera/quickstart:latest`.
+
+Secondly `$ sudo docker images` will show you all the current images you have.
+`$ sudo docker ps` will show you the current _running_ Docker containers and `$ sudo docker ps -a` will show _all_ the containers.
+
+Starting the Cloudera docker image: `sudo docker run --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 80:80 -p 7180:7180 cloudera/quickstart /usr/bin/docker-quickstart`. This starts Cloudera in a new docker container. If you in your browser go to localhost you will arrive at the guided tutorial. localhost:8888 to Hue and localhost:7180 to Cloudera Manager. The shell will also be overtaken by docker. For more information please read [this](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
+
+To start cloudera manager in docker: `$ /home/cloudera/cloudera-manager --express`
+
+### Exiting Docker and Saving
+_TO DO_
+
+
+
+
+
