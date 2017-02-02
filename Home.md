@@ -26,7 +26,11 @@ For more information please read [this](https://www.cloudera.com/documentation/e
 
 
 ### Exiting Docker and Saving
-_TO DO_
+Assuming you have a docker container still running and you want to save it, this is how we do:
+Open a new terminal. Run `$ sudo docker ps` to see all the running containers. Copy the _CONTAINER ID_ and run `$ sudo docker commit -p <copied-container-id> <new-image-name>`. You can then exit docker using the `exit` command if docker is still attached to the shell.
+
+To run the saved image do: ``$ sudo docker run --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 80:80 -p 7180:7180 <image-name> /usr/bin/docker-quickstart``
+
 
 
 
