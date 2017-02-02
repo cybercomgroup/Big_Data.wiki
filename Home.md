@@ -17,9 +17,13 @@ Firstly we need to get the cloudera docker image using `$ sudo docker pull cloud
 Secondly `$ sudo docker images` will show you all the current images you have.
 `$ sudo docker ps` will show you the current _running_ Docker containers and `$ sudo docker ps -a` will show _all_ the containers.
 
-Starting the Cloudera docker image: `sudo docker run --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 80:80 -p 7180:7180 cloudera/quickstart /usr/bin/docker-quickstart`. This starts Cloudera in a new docker container. If you in your browser go to localhost you will arrive at the guided tutorial. localhost:8888 to Hue and localhost:7180 to Cloudera Manager. The shell will also be overtaken by docker. For more information please read [this](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
+Starting the Cloudera docker image: `sudo docker run --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 80:80 -p 7180:7180 cloudera/quickstart /usr/bin/docker-quickstart`. This starts Cloudera in a new docker container. If you in your browser go to _localhost_ you will arrive at the guided tutorial. _localhost:8888_ to Hue and _localhost:7180_ to Cloudera Manager. The shell will also be overtaken by docker. 
 
 To start cloudera manager in docker: `$ /home/cloudera/cloudera-manager --express`
+
+For more information please read [this](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
+
+
 
 ### Exiting Docker and Saving
 _TO DO_
