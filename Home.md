@@ -35,6 +35,9 @@ To run the saved image do: ``$ sudo docker run --hostname=quickstart.cloudera --
 `$ sudo docker cp <path-to-source> <container-id>:<path-to-destination>`
 It is also possible to copy from docker machine to local using: `$ sudo docker cp <container-id>:<path-to-source> <path-to-destination>`.
 
+## Issues
+
+We had issues with hue, solved it by going to cloudera manager and ignore host clock offset issue fixed this.
 
 
 
