@@ -1,5 +1,6 @@
 # Order of operations
-## Retrieve the data of interest(in this case just created)
+Simple example
+## Retrieve the data of interest
 val lines = sc.parallelize(List("This is","an example"))
 
 ## Map operation
