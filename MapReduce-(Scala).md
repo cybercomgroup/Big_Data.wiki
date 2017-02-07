@@ -2,6 +2,7 @@
 ## Simple example
 ### Retrieve the data of interest
 val lines = sc.parallelize(List("This is","an example"))
+/// Figure out how to pull the data from HDFS stat!!
 
 ### Map operation
 val length = test.map(line => line.length)
