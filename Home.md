@@ -1,8 +1,4 @@
 # Big Data wiki
 
-## Testing the enviorment
-### [Docker](https://github.com/cybercomgroup/Big_Data/wiki/Docker)
-
-## Cloudera Tools
-### [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
-### [Python](https://github.com/cybercomgroup/Big_Data/wiki/Python)
+## [Cloudera](https://github.com/cybercomgroup/Big_Data/wiki/)
+## IBM Open Platform
