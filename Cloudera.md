@@ -6,3 +6,6 @@
 ## Cloudera Tools
 ### [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
 ### [Python](https://github.com/cybercomgroup/Big_Data/wiki/Python)
+
+## Datasets
+### [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
