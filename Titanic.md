@@ -5,7 +5,7 @@
 
 ## Visualising
 
-### Sex
+### Gender
 ![Survival by gender](https://github.com/cybercomgroup/Big_Data/blob/development/Images/survival_by_gender.png)
 
 ### Class&Gender
