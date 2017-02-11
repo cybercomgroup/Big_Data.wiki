@@ -1,3 +1,8 @@
 # Big Data wiki
 
-## [Testing with Docker](https://github.com/cybercomgroup/Big_Data/wiki/Docker)
+## Testing the enviorment
+### [Docker](https://github.com/cybercomgroup/Big_Data/wiki/Docker)
+
+## Cloudera Tools
+### [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
+### [Python](https://github.com/cybercomgroup/Big_Data/wiki/Python)
