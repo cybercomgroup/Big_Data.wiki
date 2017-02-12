@@ -8,8 +8,11 @@
 ### Gender
 ![Survival by gender](https://github.com/cybercomgroup/Big_Data/blob/development/Images/survival_by_gender.png)
 
+What we first can see is there were a lot of men on the Titanic (Age is not considered here) and that rate of survival for men is very low. Women have a significantly higher chance of survival.
+
 ### Class&Gender
 ![Class and gender survival](https://github.com/cybercomgroup/Big_Data/blob/development/Images/class_and_gender_survival.png)
+
 
 ### Parch
 ![Survivors by parch](https://github.com/cybercomgroup/Big_Data/blob/development/Images/survivors_by_parch.png)
