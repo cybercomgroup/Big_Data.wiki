@@ -29,6 +29,8 @@ Open a new terminal. Run `$ sudo docker ps` to see all the running containers. C
 
 To run the saved image do: ``$ sudo docker run --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 80:80 -p 7180:7180 <image-name> /usr/bin/docker-quickstart``
 
+** We hade issues with this, docker does not really seem to support saving a cloudera session very well. **
+
 ## Copying file from Local Machine to Docker system
 `$ sudo docker cp <path-to-source> <container-id>:<path-to-destination>`
 It is also possible to copy from docker machine to local using: `$ sudo docker cp <container-id>:<path-to-source> <path-to-destination>`.
@@ -36,3 +38,4 @@ It is also possible to copy from docker machine to local using: `$ sudo docker c
 ## Issues
 
 We had issues with hue, solved it by going to cloudera manager and ignore host clock offset issue fixed this.
+Docker does not really support saving a Cloudera session, saving once might work. After a couple of saves etc files start to disappear.
