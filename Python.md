@@ -26,4 +26,6 @@ You can certainly decrypt what the code is doing. Run the script using `python2 
 
 If you want to you can now update anaconda again: `$ conda update --all`
 
+Read [this](https://crs4.github.io/pydoop/tutorial/index.html) basic tutorial to get familiarized with pydoop and its tools.
+
 _This Wiki entry is WIP_
