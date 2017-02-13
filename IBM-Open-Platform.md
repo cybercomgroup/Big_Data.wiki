@@ -65,7 +65,44 @@ The default username and password is required only for the first login. You can 
 
 12. On the Get Started page, enter a name for the cluster you want to create. The name cannot contain blank spaces or special characters. Click Next. 
 
+13. On the Select Stack page, click the Stack version you want to install (IBM Open Platform with Apache Hadoop). Click Next ** This needs to be checked **
 
+14. On the Install Options page, complete the following two steps:
+    1. In Target Hosts, add the list of hosts that the Ambari server will manage and the IBM Open Platform with Apache Hadoop software will deploy. Specify one node per line, as in the following example:
+        ```
+        host1.company.com
+        host2.company.com
+        host3.company.com
+        host4.company.com
+        ```
+    The host name must be the fully qualified domain name (FQDN).
+    
+    2. Provide your SSH Private Key to automatically register hosts. Click SSH Private Key. The private key file is /root/.ssh/id_rsa, if the root user installed the Ambari server. If you installed as a non-root user, then the default private key is in the .ssh directory in the non-root user's home directory. Click Choose File to find the private key file you installed previously. You should have retained a copy of the SSH private key (.ssh/id_rsa) in your local directory when you set up password-less SSH (see Preparing your environment). Copy and paste the key into the text box manually. Click the Register and Confirm button. You have the option to either upload the private key file with the Ambari web interface or you can paste the content of the file to the web interface.
+
+15. On the Confirm Hosts page, you check that the correct hosts for your cluster have been located. When you have confirmed the hosts, click Next.
+
+16. On the Choose Services page, select the services you want to install. ** Need to specify what to install **
+
+17. On the Assign Masters page, assign the master nodes to hosts in your cluster for the services you selected. Refer to the right column for the default service assignments by host. You can accept the current default assignments. To assign a new host to run services, click the dropdown list next to the master node in the left column and select a new host. Click Next.
+
+18. On the Assign Slaves and Clients page, assign the slave and client components to hosts in your cluster. You can accept the default assignments. Click all or none to decide the host assignments. Or, you can select one or more components next to a selected host (that is, DataNode, NodeManager, RegionServer, Flume, Client). Click Next. 
+Tip: If you anticipate adding the Big SQL service at some later time, you must include all clients on all the anticipated Big SQL worker nodes. Big SQL specifically needs the HDFS, Hive, HBase, Sqoop, HCat, and Oozie clients. 
+
+19. On the Customize Services page, select configuration settings for the services selected. Default values are filled in automatically when available and they are the recommended values. The installation wizard prompts you for required fields (such as password entries) by displaying a number in a circle next to an installed service. Click the number and enter the requested information in the field outlined in red. Make sure that the service port that is set is not already used by another component.  
+Important: For example, the Knox gateway port is, by default, set as 8443. But, when the Ambari server is set up with HTTPs, and the SSL port is set up using 8443, then you must change the Knox gateway port to some other value.
+Warning: Thoroughly review all of the directory settings for data and logs in the services configuration to make sure that the proper disks are used. This is especially important for Hadoop data directory settings such as namenode directories, and datanode direc
+
+Note: If you are working in an LDAP environment where users are set up centrally by the LDAP administrator and therefore, already exist, selecting the defaults can cause the installation to fail. Open the Misc tab, and check the box to ignore user modification errors.
+
+For IBM BigInsights Enterprise Management moduleSpectrum ScaleIf you will be using Spectrum Scale, the settings for core-site, hdfs-site and hadoop-env are located on the Spectrum Scale tab.
+
+20. When you have completed the configuration of the services, click Next.
+
+21. On the Review page, verify that your settings are correct. Click Deploy. 
+
+22. The Install, Start, and Test page shows the progress of the installation. The progress bar at the top of the page gives the overall status while the main section of the page gives the status for each host. Logs for a specific task can be displayed by clicking on the task. Click the link in the Message column to find out what tasks have been completed for a specific host or to see the warnings that have been encountered. When the Ambari web interface displays messages about the install status and displays the Next button, click it to proceed to the next page.
+
+23. On the Summary page, review the accomplished tasks. Click Complete to go to the IBM Open Platform with Apache Hadoop dashboard. 
 
 # Tools
 
