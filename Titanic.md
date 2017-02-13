@@ -34,9 +34,10 @@ To judge wether this is likely to be due to the parch value itself, we will anal
 have overrepresentation in any of the more obvious factors that give decreased survival chance.
 
 ![SibSp by Gender](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/sibsp_by_gender.png)
-Notably the previously mentioned parch=0 group has a large overrepresentation of males. Males have a much lower
-survival chance than females (See Gender section). It's therefore concluded that the parch value itself isn't markedly
+Notably the previously mentioned SibSp=0 group has a large overrepresentation of males. Males have a much lower
+survival chance than females (See Gender section). It's therefore concluded that the SibSp value itself isn't markedly
 affecting the survival chance.
+
 ### Embark
 ![Embarkment place vs survival](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/embarked.png)
 
