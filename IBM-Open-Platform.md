@@ -8,6 +8,10 @@
 * USB Memory Stick
 
 ## Steps
+### Red Hat
+1. **Something about setting up network problems and registering**
+
+### IBM Open Platform
 1. Log in to your Linux cluster as root, or as a user with root privileges.
 
 2. Ensure that the nc package is installed on all nodes.
