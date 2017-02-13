@@ -32,4 +32,5 @@ SibSp is judged to not have a consistent effect on an individual's chance of sur
 
 ### Embark
 ![Embarkment place vs survival](https://github.com/cybercomgroup/Big_Data/blob/development/Images/embarked.png)
+
 It does right now seem like place of embarkment have no correlation with survival. However, it is needed to analyse this more e.g. see if people from a certain place have a higher chance of having a first class ticket. This will be expanded.
