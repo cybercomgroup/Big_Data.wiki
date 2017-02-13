@@ -6,7 +6,9 @@ The idea behind SVM is to define a hyperplane that lies inbetween all the differ
 The classes themselves can for example be different objects with distinct visual features, where the hyperplane function is designed to see the difference between them and point out what is what in a picture.
 
 ## SVM in Python
-An easy way to use SVM is to import the machine directly as a variable: _from sklearn import svm_
+An easy way to use SVM is to import and bind the machine to a variable for use: 
+_from sklearn import svm_
+_variable = svm.SVC()_
 
 ### Supervised Learning
 The machine should be fitted against the training data available to produce a suitable hyperplane. This is done with the 'fit' method.
