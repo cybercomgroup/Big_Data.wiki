@@ -28,9 +28,9 @@ Tip: You might need to reboot your nodes if you see a message that SELinux is st
 
 10. Access the Ambari web user interface from a web browser by using the server name (the fully qualified domain name) on which you installed the software, and port 8080. For example, enter abc.com:8080.  
 Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:
-a. Edit the ambari.properties file:vi /etc/ambari-server/conf/ambari.properties   
-b. Add a line in the file to select another port:client.api.port=8081
-c. Save the file and restart the Ambari server:>sudo ambari-server restart
+   a. Edit the ambari.properties file:vi /etc/ambari-server/conf/ambari.properties   
+   b. Add a line in the file to select another port:client.api.port=8081
+   c. Save the file and restart the Ambari server:>sudo ambari-server restart
 
 
 
