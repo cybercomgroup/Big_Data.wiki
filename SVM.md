@@ -30,5 +30,5 @@ _....
 [2.5,2.5] classified as: 0
 [2.6,2.6] classified as: 1
 [6,6] classified as: 1
-...._
-**What we learn from this is that the SVM machine will assign a value to classes by rounding down when insufficient data is present to determine which class it should classify a value-set as. 
+...._  
+*What we learn from this is that the SVM machine will assign a value to classes by rounding down when insufficient data is present to determine which class it should classify a value-set as.*
