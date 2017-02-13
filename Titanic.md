@@ -23,7 +23,7 @@ have overrepresentation in any of the more obvious factors that give decreased s
 
 ![Parch by gender](https://github.com/cybercomgroup/Big_Data/blob/development/Images/parch_by_gender.png)
 Notably the previously mentioned parch=0 group has a large overrepresentation of males. Males have a much lower
-survival chance than females (See Sex section). It's therefore concluded that the parch value itself isn't markedly
+survival chance than females (See Gender section). It's therefore concluded that the parch value itself isn't markedly
 affecting the survival chance.
 
 ### SibSp
