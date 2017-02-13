@@ -81,7 +81,7 @@ The default username and password is required only for the first login. You can 
 
 15. On the Confirm Hosts page, you check that the correct hosts for your cluster have been located. When you have confirmed the hosts, click Next.
 
-16. On the Choose Services page, select the services you want to install. ** Need to specify what to install **
+16. On the Choose Services page, select the services you want to install. **Need to specify what to install**
 
 17. On the Assign Masters page, assign the master nodes to hosts in your cluster for the services you selected. Refer to the right column for the default service assignments by host. You can accept the current default assignments. To assign a new host to run services, click the dropdown list next to the master node in the left column and select a new host. Click Next.
 
@@ -90,10 +90,8 @@ Tip: If you anticipate adding the Big SQL service at some later time, you must i
 
 19. On the Customize Services page, select configuration settings for the services selected. Default values are filled in automatically when available and they are the recommended values. The installation wizard prompts you for required fields (such as password entries) by displaying a number in a circle next to an installed service. Click the number and enter the requested information in the field outlined in red. Make sure that the service port that is set is not already used by another component.  
 Important: For example, the Knox gateway port is, by default, set as 8443. But, when the Ambari server is set up with HTTPs, and the SSL port is set up using 8443, then you must change the Knox gateway port to some other value.
-Warning: Thoroughly review all of the directory settings for data and logs in the services configuration to make sure that the proper disks are used. This is especially important for Hadoop data directory settings such as namenode directories, and datanode direc
-
+Warning: Thoroughly review all of the directory settings for data and logs in the services configuration to make sure that the proper disks are used. This is especially important for Hadoop data directory settings such as namenode directories, and datanode direc.
 Note: If you are working in an LDAP environment where users are set up centrally by the LDAP administrator and therefore, already exist, selecting the defaults can cause the installation to fail. Open the Misc tab, and check the box to ignore user modification errors.
-
 For IBM BigInsights Enterprise Management moduleSpectrum ScaleIf you will be using Spectrum Scale, the settings for core-site, hdfs-site and hadoop-env are located on the Spectrum Scale tab.
 
 20. When you have completed the configuration of the services, click Next.
