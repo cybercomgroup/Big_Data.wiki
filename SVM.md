@@ -19,7 +19,7 @@ y is the correct, known classification
 With the machine fitted against the data, predictions on unknown data can be made. This is done with the 'predict' method.
 _svm.predict(data_on_same_form_as_in_X)_
 
-A simple example can be found at [simple_test.py]  (https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/simple_test.py)
+A simple example can be found at [simple_test.py(https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/simple_test.py)  
 This code fits the machine with a training set meant to teach it to assign coordinates <=[2,2] to value 0, and coordinates >[2,2] to value 1.
 What's printed on running is: 
 _....
