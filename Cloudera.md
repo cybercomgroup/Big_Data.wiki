@@ -9,3 +9,6 @@
 
 ## Datasets
 ### [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
+
+## Machine learning
+### [Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
