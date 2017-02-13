@@ -12,3 +12,4 @@
 
 ## Machine learning
 ### [Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
+### [K-Nearest Neighbor](https://github.com/cybercomgroup/Big_Data/wiki/K-Nearest Neighbor)
