@@ -2,7 +2,10 @@
 
 **Note that most of these instructions for installing IBM Open Platform are based on [this](http://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.install.doc/doc/installing_icnav.html), there are some modifications to simplify the steps.**
 
+This guide is meant for clean installs or atleast enviroments which do not include previous installs of Ambari on it. There may be side effects of re-installing Ambari, in that case it may be easier to start with a clean install of RHEL. This has only for now been tested on a single host so it may not work on multiple nodes.
+
 ## Requirements
+* Computer with atleast 40 GB disc space and 16 GB RAM
 * Red Hat Enterprise Linux 7.2 (RHEL)
 * IBM Open Platform 4.0.0.0
 * USB Memory Stick
@@ -30,6 +33,10 @@
     ``` Shell
     sudo yum install nano
     ```
+
+5. Configure host file with FQDN
+
+6. Generate SSH key
 
 ### Main
 1. Log in to your Linux cluster as root, or as a user with root privileges.
@@ -80,8 +87,6 @@ If you installed the Basic Server option on your server, the nc package might no
     sudo ambari-server reset
     sudo ambari-server start
     ```
-
-**NOTE: We should probably add something here about port forwarding as we had trouble ourselves accessign the ambari site**
 
 9. Access the Ambari web user interface from a web browser by using the server name (the fully qualified domain name) on which you installed the software, and port 8080. For example, enter abc.com:8080.  
 **Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:**
