@@ -8,15 +8,30 @@
 * USB Memory Stick
 
 ## Steps
-### Red Hat
-1. Something about setting up network problems and registering.
+### Preperation
+1. Install Red Hat in your own preffered method until you can sign in. A guide can be found [here](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/).
 
-2. Install nano because you are not hardcore enough to use vi.
+2. By default the network card is not enabled on boot in RHEL, this can be changed by editing a file.
+    ``` Shell
+    vi /etc/sysconfig/network-scripts/devices/ifcfg-<network card>
+    ```
+    Change the following line and save the file.
+    ``` Shell
+    ONBOOT=YES
+    ```
+    Then reboot the machine and the network card should be working.
+
+3. We need to register a subscription before we can use Yum. This is required as Yum is needed to install the different tools in later steps.
+   ``` Shell
+   subscription-manager register --username <username> --password <password> --auto-attach
+   ```
+
+4. Install nano because you have now realised that you are not hardcore enough to use vi.
     ``` Shell
     sudo yum install nano
     ```
 
-### IBM Open Platform
+### Main
 1. Log in to your Linux cluster as root, or as a user with root privileges.
 
 2. Ensure that the nc package is installed on all nodes.
@@ -66,6 +81,8 @@ If you installed the Basic Server option on your server, the nc package might no
     sudo ambari-server start
     ```
 
+**NOTE: We should probably add something here about port forwarding as we had trouble ourselves accessign the ambari site**
+
 9. Access the Ambari web user interface from a web browser by using the server name (the fully qualified domain name) on which you installed the software, and port 8080. For example, enter abc.com:8080.  
 **Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:**
     1. Edit the ambari.properties file.
@@ -82,7 +99,7 @@ If you installed the Basic Server option on your server, the nc package might no
     ```
 
 10. Log in to the Ambari server (http://<server-name>:8080) with the default username and password: admin/admin. 
-The default username and password is required only for the first login. You can configure users and groups after the first login to the Ambari web interface. The port 8080 is the default. If you changed the default port in the previous step, use the modified port number.
+The default username and password is required only for the first login. You SHOULD configure users and groups after the first login to the Ambari web interface. The port 8080 is the default. If you changed the default port in the previous step, use the modified port number.
 
 11. On the Welcome page, click Launch Install Wizard.
 
@@ -119,7 +136,7 @@ For IBM BigInsights Enterprise Management moduleSpectrum ScaleIf you will be usi
 
 20. When you have completed the configuration of the services, click Next.
 
-21. On the Review page, verify that your settings are correct. Click Deploy. 
+21. On the Review page, verify that your settings are correct, click Deploy. 
 
 22. The Install, Start, and Test page shows the progress of the installation. The progress bar at the top of the page gives the overall status while the main section of the page gives the status for each host. Logs for a specific task can be displayed by clicking on the task. Click the link in the Message column to find out what tasks have been completed for a specific host or to see the warnings that have been encountered. When the Ambari web interface displays messages about the install status and displays the Next button, click it to proceed to the next page.
 
