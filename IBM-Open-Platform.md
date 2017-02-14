@@ -9,7 +9,11 @@
 
 ## Steps
 ### Red Hat
-1. **Something about setting up network problems and registering**
+1. Something about setting up network problems and registering
+2. Install nano because you are not hardcore enough to use vi.
+    ``` Shell
+    sudo yum install nano
+    ```
 
 ### IBM Open Platform
 1. Log in to your Linux cluster as root, or as a user with root privileges.
@@ -20,9 +24,16 @@
     ``` 
 If you installed the Basic Server option on your server, the nc package might not be installed, which might result in the failure on data nodes of the IBM Open Platform with Apache Hadoop.
 
-3. Locate the RPM file, such as iop-4.1.0.0-1.el6.x86_64.rpm, that you downloaded from the download site. Run the following command to install the ambari.repo file into /etc/yum.repos.d in RHEL operating systems. 
+3. Download the RPM file, which can be found [here](http://www-03.ibm.com/software/products/sv/ibm-open-platform-with-apache-hadoop). The filename will be in a similar format to "iop-4.1.0.0-1.el6.x86_64.rpm". Fastest way is to download the file on another computer and then moving it with a USB drive. Mounting the drive and moving the file can be done in the following way: 
     ``` Shell
-    yum install iop-4.1.0.0-1.<version>.<platform>.rpm
+    mkdir /media
+    mount /device/<device name> /media
+    mv iop-4.1.0.0-1.el6.x86_64.rpm /
+    umount /device/<device name>
+    ```
+    Then run the following command to install the ambari.repo file into /etc/yum.repos.d. 
+    ``` Shell
+    yum install iop-4.1.0.0-1.el6.x86_64.rpm
     ```
 
 4. Clean the yum cache on each node so that the right packages from the remote repository are seen by your local yum.
@@ -30,10 +41,17 @@ If you installed the Basic Server option on your server, the nc package might no
     yum clean all
     ```
 
-5. Install the Ambari server on the intended management node, using the following command: `yum install ambari-server` Accept the install defaults.
+5. Install the Ambari server on the intended management node, using the following command: 
+    ``` Shell
+    yum install ambari-server
+    ``` 
+    Accept the install defaults.
 
-6. Set up the Ambari server: a.Run the following command: `sudo ambari-server setup` A Java JDK is installed as part of the Ambari server setup. However, the Ambari server setup also allows you to reuse an existing JDK. The command is: `sudo ambari-server setup -j /full/path/to/JDK` The JDK path set by the -j parameter must be the same on each node in the cluster. For a list of the currently supported JDK versions, see Upgrading the Java (JDK) version.
-Tip: You might need to reboot your nodes if you see a message that SELinux is still enabled.
+6. Set up the Ambari server run the following command: 
+    ``` Shell 
+    sudo ambari-server setup
+    ``` 
+   A Java JDK is installed as part of the Ambari server setup. **Tip: You might need to reboot your nodes if you see a message that SELinux is still enabled.**
 
 7. Start the Ambari server, using the following command.
     ``` Shell
@@ -48,10 +66,10 @@ Tip: You might need to reboot your nodes if you see a message that SELinux is st
     ```
 
 9. Access the Ambari web user interface from a web browser by using the server name (the fully qualified domain name) on which you installed the software, and port 8080. For example, enter abc.com:8080.  
-Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:
+**Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:**
     1. Edit the ambari.properties file.
     ``` Shell 
-    vi /etc/ambari-server/conf/ambari.properties
+    nano /etc/ambari-server/conf/ambari.properties
     ``` 
     2. Add a line in the file to select another port.
     ``` Shell 
@@ -69,7 +87,7 @@ The default username and password is required only for the first login. You can 
 
 12. On the Get Started page, enter a name for the cluster you want to create. The name cannot contain blank spaces or special characters. Click Next. 
 
-13. On the Select Stack page, click the Stack version you want to install (IBM Open Platform with Apache Hadoop). Click Next ** This needs to be checked **
+13. On the Select Stack page, click the Stack version you want to install (IBM Open Platform with Apache Hadoop). Click Next **This needs to be checked**
 
 14. On the Install Options page, complete the following two steps:
     1. In Target Hosts, add the list of hosts that the Ambari server will manage and the IBM Open Platform with Apache Hadoop software will deploy. Specify one node per line, as in the following example:
