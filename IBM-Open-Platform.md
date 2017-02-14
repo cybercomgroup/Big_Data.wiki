@@ -9,7 +9,8 @@
 
 ## Steps
 ### Red Hat
-1. Something about setting up network problems and registering
+1. Something about setting up network problems and registering.
+
 2. Install nano because you are not hardcore enough to use vi.
     ``` Shell
     sudo yum install nano
