@@ -52,3 +52,8 @@ The first thing I notice is that almost everyone from 'Q' is in third class but 
 Half of the people that embarked in 'C' had first class tickets and about the other half had third class tickets. Very few had Second class tickets. People that embarked from 'C' has a pretty good chance of being "rich" and therefor a good chance of survival.
 
 There is nothing in particular I can see from 'S'.
+
+###Age
+![Survivors by age](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/age_survival_rate.png)
+
+The biggest age group was young adult to 38 year olds. However their seem to be none relation to who survived and who did not according to age. The few thing might be that the older generation has a lower survival rate then the rest of the age groups. Other than that it's not really any conclusion to be made from the data.
