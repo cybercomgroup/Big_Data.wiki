@@ -88,5 +88,6 @@ The visualisation, which for some is easy to see is:
 Master is male-only title so if a male is master, he has a higher chance of survival than if he would be a Mister. Married women have a higher survival rate than unmarried women. I am not entirely sure about rare titles, because some of the rare titles are military and some of them are really high class. I might need a separate title to group military titles. Also "Dr" might not have a high enough sample size to mean anything.
 
 ## SVM application
-The SVM algorithm has been used to fascilitate machine learning on the dataset. An [initial attempt](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/titanic_data_prediction.py) used a majority of the fields to fit the SVM, without any further scrutiny in regards to excluding further data or including more refined datapoints.
+The SVM algorithm has been used to fascilitate machine learning on the dataset.   
+An [initial attempt](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/titanic_data_prediction.py) used a majority of the fields to fit the SVM, without any further scrutiny in regards to excluding further data or including more refined datapoints.  
 The [predicted survivors](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/predicted.csv) were scored on Kaggle, earning a 61% correctness. It should be possible to improve this by being selective with the data used as a training set.
