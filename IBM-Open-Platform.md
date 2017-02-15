@@ -37,13 +37,13 @@ A set of components that allow you to monitor your Hadoop installation and to co
 ### Apache Oozie 
 A server based workflow engine optimized for running workflows that execute Hadoop jobs.
 
-###Ganglia
+### Ganglia
 An Open Source tool for monitoring high-performance computing systems.
 
 ### Nagios
 An Open Source tool for monitoring systems, services, and networks.
 
-#### Apache Sqoop
+### Apache Sqoop
 A component that provides a mechanism for moving data between Hadoop and external structured data stores. Can be integrated with Oozie workflows.
 
 | Function | Description |
@@ -59,7 +59,7 @@ A component that provides a mechanism for moving data between Hadoop and externa
 | list-tables | List available tables in a database |
 | version | Display version information |
 
-##Ambari Views
+## Ambari Views
 Here you can create views for the different applications installed on the ambari server, for example you can create a view for browsing the HDFS or a simple query manager for HQL
 
 ### Hive View
@@ -71,6 +71,10 @@ running larger more complex jobs that need to be automated, but it is ideal to g
 ### File View
 Used to browser the HDFS file system, and also has the possiblity to both upload and view files. Pretty
 self explanatory, as it only offers a file view GUI as an alternative to the shell.
+
+# Hadoop User Experience (HUE)
+Offers for the most part the same functionality as Ambari Views does, but is problematic to use. There it includes certain dependancies which are not supported on RedHat making it a difficult procedure to install. It is not worth the
+effort as Ambari Views offer the same features and RedHat support doesnt seem like a priority. Additionally certain versions seems to have feature breaking bugs on RedHat making it totally unusable.
 
 # Weka
 https://www.youtube.com/playlist?list=PLJbE6j2EG1pZnBhOg3_Rb63WLCprtyJag
