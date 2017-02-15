@@ -38,6 +38,15 @@ Notably the previously mentioned SibSp=0 group has a large overrepresentation of
 survival chance than females (See Gender section). It's therefore concluded that the SibSp value itself isn't markedly
 affecting the survival chance.
 
+
+### Parch and SibSp to Family?
+
+What if we instead combine the _Parch_ and _SibSp_ to a new field, _Family_. Does that give us anything?
+
+![Family survival rate](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/fam_surv.png)
+
+What we easily can see is that people with a family on the boat is more likely to survive. We know that a lot of the passengers is Males with no family. A male with a family on the boat is therefor more likely to survive when looking at this bar chart. So _Family_ have at least some impact.
+
 ### Embark
 ![Embarkment place vs survival](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/embarked.png)
 
