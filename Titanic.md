@@ -1,8 +1,4 @@
 # The Titanic dataset
-## Basic Data
-
-## Insights
-
 ## Visualising
 
 ### Gender
