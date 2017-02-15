@@ -33,4 +33,4 @@ _....
 **What we learn from this is that the SVM machine will assign a value to classes by rounding down when insufficient data is present to determine which class it should classify a value-set as.**
 
 ## Datasets we've applied SVM on
-[Titanic Dataset](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/titanic_data_prediction.py)
+[Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
