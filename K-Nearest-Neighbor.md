@@ -7,3 +7,4 @@ The algoritm works by searching for the value in the training set most alike to 
 A simple test [kNN_simple_test.py](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/kNN/kNN_simple_test.py)  
 
 ## Datasets KNN has been applied on by the group
+[Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
