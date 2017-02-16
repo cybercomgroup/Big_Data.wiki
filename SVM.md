@@ -32,5 +32,5 @@ _....
 ...._  
 **What we learn from this is that the SVM machine will assign a value to classes by rounding down when insufficient data is present to determine which class it should classify a value-set as.**
 
-## Datasets we've applied SVM on
+## Datasets SVM has been applied on by the group
 [Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
