@@ -150,3 +150,4 @@ From what we can see is that not all the is relevant. In order to predict surviv
 The SVM algorithm has been used to fascilitate machine learning on the dataset.   
 An [initial attempt](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/titanic_data_prediction.py) used a majority of the fields to fit the SVM, without any further scrutiny in regards to excluding further data or including more refined datapoints.  
 The [predicted survivors](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Code/SVM/predicted.csv) were scored on Kaggle, earning a 61% correctness. It should be possible to improve this by being selective with the data used as a training set.
+![SVM Predictions](https://github.com/cybercomgroup/Big_Data/blob/development/Cloudera/Images/SVM_predictions.png)
