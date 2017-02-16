@@ -32,5 +32,13 @@ _....
 ...._  
 **What we learn from this is that the SVM machine will assign a value to classes by rounding down when insufficient data is present to determine which class it should classify a value-set as.**
 
+## Kernels
+Two kernels have been utilized so far, the linear one and radial basis function(rbf).  
+If given complete, proper training data, a gaussian kernel(rbf is one!) should outperform or break even with
+a linear one.  
+A supposed advantage of the linear kernel is it's speed of predicting, although notably the group has experienced the opposite during useage.  
+One useful feature of the linear kernel however is the possibility to view how the algorithm chose to weight the different
+parameters of the training set. This allows some insight into which parameters that are important for decision making, which should be refined to be usefull or even which ones are possibly diluting the function.
+
 ## Datasets SVM has been applied on by the group
 [Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
