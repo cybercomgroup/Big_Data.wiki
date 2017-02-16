@@ -40,5 +40,12 @@ A supposed advantage of the linear kernel is it's speed of predicting, although 
 One useful feature of the linear kernel however is the possibility to view how the algorithm chose to weight the different
 parameters of the training set. This allows some insight into which parameters that are important for decision making, which should be refined to be usefull or even which ones are possibly diluting the function.
 
+## When to use SVM
+SVM is typically applicable in classification problems
+### Advantages
+SVM gives access to non-linear algorithms, typically allowing for greater prediction power than linear algorithms.
+### Disadvantages
+Transforms data to new dimensions -> Gives no insight into the different paramters weight, their importance or lack thereof in the decision process.
+
 ## Datasets SVM has been applied on by the group
 [Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
