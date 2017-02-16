@@ -28,4 +28,11 @@ If you want to you can now update anaconda again: `$ conda update --all`
 
 Read [this](https://crs4.github.io/pydoop/tutorial/index.html) basic tutorial to get familiarized with pydoop and its tools.
 
+## MapReduce with python
+_TO DO_
+
+```
+$ hadoop jar /usr/lib/hadoop-mapreduce/hadoop-streaming-2.6.0-cdh5.10.0.jar -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/mapper.py -mapper mapper.py -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/reducer.py -reducer reducer.py -input testing/test.csv -output output
+```
+
 _This Wiki entry is WIP_
