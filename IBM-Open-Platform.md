@@ -1,11 +1,10 @@
-# Related Pages
+# Navigation
 * [Ambari](https://github.com/cybercomgroup/Big_Data/wiki/Ambari)
 * [Java MapReduce](https://github.com/cybercomgroup/Big_Data/wiki/Java-MapReduce)
 * [Weka](https://github.com/cybercomgroup/Big_Data/wiki/Weka)
 * [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
 
-# Installing
-
+# Setup
 **Note that most of these instructions for installing IBM Open Platform are based on [this](http://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.install.doc/doc/installing_icnav.html), there are some modifications to simplify the steps.**
 
 This guide is meant for clean installs or atleast enviroments which do not include previous installs of Ambari on it. There may be side effects of re-installing Ambari, in that case it may be easier to start with a clean install of RHEL. This has only for now been tested on a single host so it may not work on multiple nodes.
@@ -44,7 +43,7 @@ This guide is meant for clean installs or atleast enviroments which do not inclu
 
 6. Generate SSH key
 
-### Main
+### Installation
 1. Log in to your Linux cluster as root, or as a user with root privileges.
 
 2. Ensure that the nc package is installed on all nodes.
