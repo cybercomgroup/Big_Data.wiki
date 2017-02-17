@@ -1,4 +1,4 @@
-# Navigation
+# Related Pages
 * [Ambari](https://github.com/cybercomgroup/Big_Data/wiki/Ambari)
 * [Java MapReduce](https://github.com/cybercomgroup/Big_Data/wiki/Java-MapReduce)
 * [Weka](https://github.com/cybercomgroup/Big_Data/wiki/Weka)
