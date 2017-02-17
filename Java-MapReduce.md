@@ -32,4 +32,4 @@ We need a solution of effectivly run java code, without manually moving the jar 
 
 * File permissions are pretty important when running the jar file, as it will fail if it does not have read/write access to both the input and output folder. It does not seem to be enough to just have permissions for the separate files in the specified folder.
 
-* For some reason there is an error if the speicified output folder already exists. Either it is a permission issue or it could be solved with a shell script which removes the directory each time its run. **PLEASE INSERT SOLUTION**
+* You need to specify an output path which does not exist in HDFS, otherwise the job will fail as it can not override the existing directory. So you will need to either delete the directory every time you run the job if you want to use the same directory. Or you could specify a new subdirectory with the current date and time, like "/output/2017-02-17_13:10".
