@@ -12,7 +12,7 @@ MapReduce jobs are split into two process. The Map function with filters the inp
     <artifactId>hadoop-client</artifactId>
     <version>2.7.3</version>
 </dependency>
-```´
+```
 
 After building move it to a directory the user has access to, and run the following command.
 
