@@ -52,3 +52,4 @@ We found that the GUI is a good tool to try things and get in touch with what is
 #Code
 [Examples from SVN](https://svn.cms.waikato.ac.nz/svn/weka/)
 ##TODO
+[How to use Weka in your java code](https://weka.wikispaces.com/Use+WEKA+in+your+Java+code)
