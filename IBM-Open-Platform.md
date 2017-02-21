@@ -3,23 +3,23 @@
 * [Java MapReduce](https://github.com/cybercomgroup/Big_Data/wiki/Java-MapReduce) - Main concept for parsing data.
 * [Weka](https://github.com/cybercomgroup/Big_Data/wiki/Weka) - Machine learning tool for Java.
 * [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive) - Sql like syntax for writing MapReduce jobs.
-* [HBase](https://github.com/cybercomgroup/Big_Data/wiki/HBase) - Table storage and quering in HDFS.
+* [HBase](https://github.com/cybercomgroup/Big_Data/wiki/HBase) - Table storage and querying in HDFS.
 * [Sugar.sh](https://github.com/cybercomgroup/Big_Data/wiki/Sugar.sh) - Helper shell script for MapReduce and Weka.
 
 # Setup
 **Note that most of these instructions for installing IBM Open Platform are based on [this](http://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.install.doc/doc/installing_icnav.html), there are some modifications to simplify the steps.**
 
-This guide is meant for clean installs or atleast enviroments which do not include previous installs of Ambari on it. There may be side effects of re-installing Ambari, in that case it may be easier to start with a clean install of RHEL. This has only for now been tested on a single host so it may not work on multiple nodes.
+This guide is meant for clean installs or at least environments which do not include previous installs of Ambari on it. There may be side effects of re-installing Ambari, in that case it may be easier to start with a clean install of RHEL. This has only for now been tested on a single host so it may not work on multiple nodes.
 
 ## Requirements
-* Computer with atleast 40 GB disc space and 16 GB RAM
+* Computer with at least 40 GB disc space and 16 GB RAM
 * Red Hat Enterprise Linux 7.2 (RHEL)
 * IBM Open Platform 4.0.0.0
 * USB Memory Stick
 
 ## Steps
-### Preperation
-1. Install Red Hat in your own preffered method until you can sign in. A guide can be found [here](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/).
+### Preparation
+1. Install Red Hat in your own preferred method until you can sign in. A guide can be found [here](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Installation_Guide/).
 
 2. By default the network card is not enabled on boot in RHEL, this can be changed by editing a file.
     ``` Shell
@@ -36,7 +36,7 @@ This guide is meant for clean installs or atleast enviroments which do not inclu
    subscription-manager register --username <username> --password <password> --auto-attach
    ```
 
-4. Install nano because you have now realised that you are not hardcore enough to use vi.
+4. Install nano because you have now realized that you are not hardcore enough to use vi.
     ``` Shell
     sudo yum install nano
     ```
@@ -51,17 +51,17 @@ This guide is meant for clean installs or atleast enviroments which do not inclu
 2. Ensure that the nc package is installed on all nodes.
     ``` Shell
     yum install -y nc
-    ``` 
+    ```
 If you installed the Basic Server option on your server, the nc package might not be installed, which might result in the failure on data nodes of the IBM Open Platform with Apache Hadoop.
 
-3. Download the RPM file, which can be found [here](http://www-03.ibm.com/software/products/sv/ibm-open-platform-with-apache-hadoop). The filename will be in a similar format to "iop-4.1.0.0-1.el6.x86_64.rpm". Fastest way is to download the file on another computer and then moving it with a USB drive. Mounting the drive and moving the file can be done in the following way: 
+3. Download the RPM file, which can be found [here](http://www-03.ibm.com/software/products/sv/ibm-open-platform-with-apache-hadoop). The filename will be in a similar format to "iop-4.1.0.0-1.el6.x86_64.rpm". Fastest way is to download the file on another computer and then moving it with a USB drive. Mounting the drive and moving the file can be done in the following way:
     ``` Shell
     mkdir /media
     mount /device/<device name> /media
     mv iop-4.1.0.0-1.el6.x86_64.rpm /
     umount /device/<device name>
     ```
-    Then run the following command to install the ambari.repo file into /etc/yum.repos.d. 
+    Then run the following command to install the ambari.repo file into /etc/yum.repos.d.
     ``` Shell
     yum install iop-4.1.0.0-1.el6.x86_64.rpm
     ```
@@ -71,16 +71,16 @@ If you installed the Basic Server option on your server, the nc package might no
     yum clean all
     ```
 
-5. Install the Ambari server on the intended management node, using the following command: 
+5. Install the Ambari server on the intended management node, using the following command:
     ``` Shell
     yum install ambari-server
-    ``` 
+    ```
     Accept the install defaults.
 
-6. Set up the Ambari server run the following command: 
-    ``` Shell 
+6. Set up the Ambari server run the following command:
+    ``` Shell
     sudo ambari-server setup
-    ``` 
+    ```
    A Java JDK is installed as part of the Ambari server setup. **Tip: You might need to reboot your nodes if you see a message that SELinux is still enabled.**
 
 7. Start the Ambari server, using the following command.
@@ -98,11 +98,11 @@ If you installed the Basic Server option on your server, the nc package might no
 9. Access the Ambari web user interface from a web browser by using the server name (the fully qualified domain name) on which you installed the software, and port 8080. For example, enter abc.com:8080.  
 **Note: You can use any available port other than 8080 that will allow you to connect to the Ambari server. In some networks, port 8080 is already in use. To use another port, do the following:**
     1. Edit the ambari.properties file.
-    ``` Shell 
+    ``` Shell
     nano /etc/ambari-server/conf/ambari.properties
-    ``` 
+    ```
     2. Add a line in the file to select another port.
-    ``` Shell 
+    ``` Shell
     client.api.port=8081
     ```
     3. Save the file and restart the Ambari server.
@@ -110,12 +110,12 @@ If you installed the Basic Server option on your server, the nc package might no
     sudo ambari-server restart
     ```
 
-10. Log in to the Ambari server (http://<server-name>:8080) with the default username and password: admin/admin. 
+10. Log in to the Ambari server (http://<server-name>:8080) with the default username and password: admin/admin.
 The default username and password is required only for the first login. You SHOULD configure users and groups after the first login to the Ambari web interface. The port 8080 is the default. If you changed the default port in the previous step, use the modified port number.
 
 11. On the Welcome page, click Launch Install Wizard.
 
-12. On the Get Started page, enter a name for the cluster you want to create. The name cannot contain blank spaces or special characters. Click Next. 
+12. On the Get Started page, enter a name for the cluster you want to create. The name cannot contain blank spaces or special characters. Click Next.
 
 13. On the Select Stack page, click the Stack version you want to install (IBM Open Platform with Apache Hadoop). Click Next **This needs to be checked**
 
@@ -128,7 +128,7 @@ The default username and password is required only for the first login. You SHOU
         host4.company.com
         ```
     The host name must be the fully qualified domain name (FQDN).
-    
+
     2. Provide your SSH Private Key to automatically register hosts. Click SSH Private Key. The private key file is /root/.ssh/id_rsa, if the root user installed the Ambari server. If you installed as a non-root user, then the default private key is in the .ssh directory in the non-root user's home directory. Click Choose File to find the private key file you installed previously. You should have retained a copy of the SSH private key (.ssh/id_rsa) in your local directory when you set up password-less SSH (see Preparing your environment). Copy and paste the key into the text box manually. Click the Register and Confirm button. You have the option to either upload the private key file with the Ambari web interface or you can paste the content of the file to the web interface.
 
 15. On the Confirm Hosts page, you check that the correct hosts for your cluster have been located. When you have confirmed the hosts, click Next.
@@ -137,15 +137,15 @@ The default username and password is required only for the first login. You SHOU
 
 17. On the Assign Masters page, assign the master nodes to hosts in your cluster for the services you selected. Refer to the right column for the default service assignments by host. You can accept the current default assignments. To assign a new host to run services, click the dropdown list next to the master node in the left column and select a new host. Click Next.
 
-18. On the Assign Slaves and Clients page, assign the slave and client components to hosts in your cluster. You can accept the default assignments. Click all or none to decide the host assignments. Or, you can select one or more components next to a selected host (that is, DataNode, NodeManager, RegionServer, Flume, Client). Click Next. 
-**Tip: If you anticipate adding the Big SQL service at some later time, you must include all clients on all the anticipated Big SQL worker nodes. Big SQL specifically needs the HDFS, Hive, HBase, Sqoop, HCat, and Oozie clients.** 
+18. On the Assign Slaves and Clients page, assign the slave and client components to hosts in your cluster. You can accept the default assignments. Click all or none to decide the host assignments. Or, you can select one or more components next to a selected host (that is, DataNode, NodeManager, RegionServer, Flume, Client). Click Next.
+**Tip: If you anticipate adding the Big SQL service at some later time, you must include all clients on all the anticipated Big SQL worker nodes. Big SQL specifically needs the HDFS, Hive, HBase, Sqoop, HCat, and Oozie clients.**
 
 19. On the Customize Services page, select configuration settings for the services selected. Default values are filled in automatically when available and they are the recommended values. The installation wizard prompts you for required fields (such as password entries) by displaying a number in a circle next to an installed service. Click the number and enter the requested information in the field outlined in red. Make sure that the service port that is set is not already used by another component.
 
 20. When you have completed the configuration of the services, click Next.
 
-21. On the Review page, verify that your settings are correct, click Deploy. 
+21. On the Review page, verify that your settings are correct, click Deploy.
 
 22. The Install, Start, and Test page shows the progress of the installation. The progress bar at the top of the page gives the overall status while the main section of the page gives the status for each host. Logs for a specific task can be displayed by clicking on the task. Click the link in the Message column to find out what tasks have been completed for a specific host or to see the warnings that have been encountered. When the Ambari web interface displays messages about the install status and displays the Next button, click it to proceed to the next page.
 
-23. On the Summary page, review the accomplished tasks. Click Complete to go to the IBM Open Platform with Apache Hadoop dashboard. 
+23. On the Summary page, review the accomplished tasks. Click Complete to go to the IBM Open Platform with Apache Hadoop dashboard.

@@ -10,10 +10,10 @@ A special purpose file system that is designed to work the MapReduce engine. It 
 ### MapReduce
 A framework for performing high volume distributed data processing using the MapReduce programming paradigm.
 
-## Essential Hadoop 
+## Essential Hadoop
 A set of Apache components designed to ease working with Core Hadoop.
 
-### Apache Pig 
+### Apache Pig
 A platform for creating higher level data flow programs that can be compiled into sequences of MapReduce programs, using Pig Latin, the platform’s native language.
 
 ### Apache Hive
@@ -34,7 +34,7 @@ A centralized tool for providing services to highly distributed systems. ZooKeep
 ## Utilities
 A set of components that allow you to monitor your Hadoop installation and to connect Hadoop with your larger compute environment.
 
-### Apache Oozie 
+### Apache Oozie
 A server based workflow engine optimized for running workflows that execute Hadoop jobs.
 
 ### Ganglia
@@ -64,14 +64,14 @@ Here you can create views for the different applications installed on the ambari
 
 ### Hive View
 The easiest way to run Hive queries without having to SSH into the master server. One thing to note is
-that the signed in user in Ambari needs to have the proper permissions for the HDFS file beign accessed.
+that the signed in user in Ambari needs to have the proper permissions for the HDFS file begin accessed.
 This is a very useful tool together with the File View for testing purposes. It may not be ideal when
 running larger more complex jobs that need to be automated, but it is ideal to get quick results.
 
 ### File View
-Used to browser the HDFS file system, and also has the possiblity to both upload and view files. Pretty
+Used to browser the HDFS file system, and also has the possibility to both upload and view files. Pretty
 self explanatory, as it only offers a file view GUI as an alternative to the shell.
 
 # Hadoop User Experience (HUE)
 Offers for the most part the same functionality as Ambari Views does, but is problematic to use. There it includes certain dependancies which are not supported on RedHat making it a difficult procedure to install. It is not worth the
-effort as Ambari Views offer the same features and RedHat support doesnt seem like a priority. Additionally certain versions seems to have feature breaking bugs on RedHat making it totally unusable.
+effort as Ambari Views offer the same features and RedHat support doesn't seem like a priority. Additionally certain versions seems to have feature breaking bugs on RedHat making it totally unusable.

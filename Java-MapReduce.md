@@ -1,6 +1,6 @@
 # Introduction
 
-MapReduce jobs are split into two process. The Map function with filters the input data and splits it into key/value pairs and the reduce function which summarizes the mapped data, such as counting an occurence.
+MapReduce jobs are split into two process. The Map function with filters the input data and splits it into key/value pairs and the reduce function which summarizes the mapped data, such as counting an occurrence.
 
 # How To
 
@@ -24,9 +24,9 @@ hadoop jar WordCount.jar /user/root/input /user/root/output
 
 Note that the input and output files are located in HDFS and not in the local file system. That is why you either have to run the first two commands, or do the same thing from the Ambari File View. The first command create the directory input and the second command moves the "words.txt" file into that new directory. All folders in the input directory will be used, so make a note of what is present in it as unexpected results may occur otherwise. The result will be put in a file called Part-00000 present in the output directory.
 
-## Debug Enviroment
+## Debug Environment
 
-We need a solution of effectivly run java code, without manually moving the jar file each time.
+We need a solution of effectively run java code, without manually moving the jar file each time.
 
 # Common Problems
 
