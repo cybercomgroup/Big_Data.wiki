@@ -34,5 +34,8 @@ _TO DO_
 ```
 $ hadoop jar /usr/lib/hadoop-mapreduce/hadoop-streaming-2.6.0-cdh5.10.0.jar -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/mapper.py -mapper mapper.py -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/reducer.py -reducer reducer.py -input testing/test.csv -output output
 ```
-
 _This Wiki entry is WIP_
+
+## h5 file format
+Python is **NOT** recommended for use in map/reduce jobs for hadoop on .h5 files.  
+In Hadoop, Python and other non-java languages perform map and reduce functions by feeding the desired input into the function from stdin. .h5 files are hierarchical in structure, and therefore their contents are accessed in much the same way as files in a file system. This means that they need to be read in their entirety in order to extract their contents, which cannot be done through stdin input.
