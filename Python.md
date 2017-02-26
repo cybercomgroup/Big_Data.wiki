@@ -29,12 +29,28 @@ If you want to you can now update anaconda again: `$ conda update --all`
 Read [this](https://crs4.github.io/pydoop/tutorial/index.html) basic tutorial to get familiarized with pydoop and its tools.
 
 ## MapReduce with python
-_TO DO_
+MapReduce in python takes use of hadoop streaming. Which basically means that the mapper and reducer communicates via stdin/stdout.
 
+It is very important that `!#/usr/bin/env python` is at the top of the mapper.py and reducer.py, otherwise it won't work. Just to be sure, also set the mapper.py and reducer.py to executable. `$ chmod +x mapper.py`, `$ chmod +x reducer.py`
+
+A simple mapper might look something like:
+```python
+#!/usr/bin/env python
+import sys
+
+for line in sys.stdin:
+    line = line.split(',')
+    print(line[0], 1)
+```
+
+I won't discuss the principles of MapReduce and how to create them, it is assumed you know that.
+It is possible to use libs such as numpy etc, but in order to that, numpy needs to be installed on every node on the cluster. It is also possible to send in the command. But that will not be discussed here.
+
+When you have your mapper and reducer, you can run MapReduce job using:
 ```
 $ hadoop jar /usr/lib/hadoop-mapreduce/hadoop-streaming-2.6.0-cdh5.10.0.jar -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/mapper.py -mapper mapper.py -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/reducer.py -reducer reducer.py -input testing/test.csv -output output
 ```
-_This Wiki entry is WIP_
+In some cases you might not need a reducer, and can the use `reducer NONE`. When the job is done, the output will be in output/part-00000 _(Most likely)_, in your hdfs.
 
 ## h5 file format
 Python is **NOT** recommended for use in map/reduce jobs for hadoop on .h5 files.  
