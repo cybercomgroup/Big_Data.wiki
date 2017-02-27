@@ -50,6 +50,11 @@ When you have your mapper and reducer, you can run MapReduce job using:
 ```
 $ hadoop jar /usr/lib/hadoop-mapreduce/hadoop-streaming-2.6.0-cdh5.10.0.jar -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/mapper.py -mapper mapper.py -file /home/bigdata/Big_Data/Cloudera/Code/mapreduce/reducer.py -reducer reducer.py -input testing/test.csv -output output
 ```
+
+Or in QuickStart VM:
+`$ hadoop jar /opt/cloudera/parcels/CDH/lib/hadoop-mapreduce/hadoop-streaming.jar -file ... -mapper ... -file ... - reducer .... -input ... -output ....
+`
+
 In some cases you might not need a reducer, and can the use `reducer NONE`. When the job is done, the output will be in output/part-00000 _(Most likely)_, in your hdfs.
 
 ## h5 file format
