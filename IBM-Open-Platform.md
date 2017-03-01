@@ -3,8 +3,8 @@
 * [Java MapReduce](https://github.com/cybercomgroup/Big_Data/wiki/Java-MapReduce) - Main concept for parsing data.
 * [Weka](https://github.com/cybercomgroup/Big_Data/wiki/Weka) - Machine learning tool for Java.
 * [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive) - Sql like syntax for writing MapReduce jobs.
-* [HBase](https://github.com/cybercomgroup/Big_Data/wiki/HBase) - Table storage and querying in HDFS.
-* [Sugar.sh](https://github.com/cybercomgroup/Big_Data/wiki/Sugar.sh) - Helper shell script for MapReduce and Weka.
+* [HBase](https://github.com/cybercomgroup/Big_Data/wiki/HBase) - Database storage and querying in HDFS.
+* [Oozie](https://github.com/cybercomgroup/Big_Data/wiki/Oozie) - Workflow management and scheduling tool.
 
 # Setup
 **Note that most of these instructions for installing IBM Open Platform are based on [this](http://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.install.doc/doc/installing_icnav.html), there are some modifications to simplify the steps.**
