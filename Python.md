@@ -7,12 +7,12 @@ Installing Anaconda is very simple, just follow [this](https://docs.continuum.io
 
 Just beware that the `$ python` command starts a python 3.x shell and not a python 2.7.x shell.
 
-## Installing Pydoop
-Pydoop is a module in python to easily access the Hadoop Distributed File System and create Map Reduce-jobs.
+## ~~Installing Pydoop~~
+~~Pydoop is a module in python to easily access the Hadoop Distributed File System and create Map Reduce-jobs.~~
 
-Pydoop is most easily installed using Anaconda. But first we need to downgrade Anaconda's python since pydoop doesn't seem to have a stable release for python 3.6. We do this by running: `$ conda install xz=5.0.5`. I am not entirely sure what this does, but it downgrades the anaconda modules so pydoop can run. Now install pydoop using conda: `$ conda install -c ijstokes pydoop=1.2.0`.
+~~Pydoop is most easily installed using Anaconda. But first we need to downgrade Anaconda's python since pydoop doesn't seem to have a stable release for python 3.6. We do this by running: `$ conda install xz=5.0.5`. I am not entirely sure what this does, but it downgrades the anaconda modules so pydoop can run. Now install pydoop using conda: `$ conda install -c ijstokes pydoop=1.2.0`.~~
 
-Write a short python script, I used:
+~~Write a short python script, I used:~~
 ```python 
 import pydoop.hdfs as hdfs
 
@@ -22,11 +22,13 @@ hdfs.dump("hello hadoop", "test/hello.txt")
 text = hdfs.load("test/hello.txt")
 print(text)
 ```
-You can certainly decrypt what the code is doing. Run the script using `python2 <name>.py`, note __python2__, there is some issue when python3 renamed _unicode_ to _str_ or something like that. Make sure that the script runs.
+~~You can certainly decrypt what the code is doing. Run the script using `python2 <name>.py`, note __python2__, there is some issue when python3 renamed _unicode_ to _str_ or something like that. Make sure that the script runs.~~
 
-If you want to you can now update anaconda again: `$ conda update --all`
+~~If you want to you can now update anaconda again: `$ conda update --all`~~
 
-Read [this](https://crs4.github.io/pydoop/tutorial/index.html) basic tutorial to get familiarized with pydoop and its tools.
+~~Read [this](https://crs4.github.io/pydoop/tutorial/index.html) basic tutorial to get familiarized with pydoop and its tools.~~
+
+**We ended up not using pydoop while it might be easy to read files, it is unintuitive and limited when creating mapreduce jobs.**
 
 ## MapReduce with python
 MapReduce in python takes use of hadoop streaming. Which basically means that the mapper and reducer communicates via stdin/stdout.
