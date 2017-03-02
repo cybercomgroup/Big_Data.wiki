@@ -12,4 +12,30 @@ Transformation functions are: map(), reduceByKey()
 Action functions are: take(), reduce(), saveAsTextFile(), collect()
   
 ## Map/Reduce
+
+## How to use it
+
+PySpark is very easy to use and what we recommend when accessing data on _HDFS_, writings to HDFS, and MapReduce jobs.
+
+```python
+from pyspark import SparkConf
+from pyspark import SparkContext
+
+conf = SparkConf()
+conf.setMaster('yarn-client')
+conf.setAppName('JobName')
+sc = SparkContext(conf=conf)
+
+rdd = sc.textFile("hdfs:///hadoop_user/file.txt")
+.
+.
+.
+.
+.
+.
+```
+This a code sample of how to set up a simple PySpark job and loading a file from HDFS. The file is in the RDD format when you read it using the spark context, and you need to handle it accordingly.
+
+You can then run your script as a spark job using: ```$ PYSPARK_PYTHON=/opt/cloudera/parcels/Anaconda/bin/python spark-submit <file>.py```. 
+
  
