@@ -39,4 +39,5 @@ This a code sample of how to set up a simple PySpark job and loading a file from
 You can then run your script as a spark job using:  
 ```$ PYSPARK_PYTHON=/opt/cloudera/parcels/Anaconda/bin/python spark-submit <file>.py```. 
 
+**Any code ran as part of a PySpark job will be distributed on the hadoop cluster**. For this reason the map, filter and reduce functions are not the actual windows toward distributing the workload, but simply methods for applying a function to all items in an object.
  
