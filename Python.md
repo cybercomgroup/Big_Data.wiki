@@ -46,7 +46,7 @@ print(text)
 ## MapReduce with python
 MapReduce in python takes use of hadoop streaming. Which basically means that the mapper and reducer communicates via stdin/stdout.
 
-It is very important that `!#/usr/bin/env python` is at the top of the mapper.py and reducer.py, otherwise it won't work. Just to be sure, also set the mapper.py and reducer.py to executable. `$ chmod +x mapper.py`, `$ chmod +x reducer.py`
+It is very important that the _shebang_ `!#/usr/bin/env python` is at the top of the mapper.py and reducer.py, otherwise it won't work. Just to be sure, also set the mapper.py and reducer.py to executable. `$ chmod +x mapper.py`, `$ chmod +x reducer.py`
 
 A simple mapper might look something like:
 ```python
@@ -71,6 +71,10 @@ Or in QuickStart VM:
 `
 
 In some cases you might not need a reducer, and can the use `reducer NONE`. When the job is done, the output will be in output/part-00000 _(Most likely)_, in your hdfs.
+
+This particular method takes use of the _hadoop streaming jar_, which basically is a wrapper that let's you program in many different languages where the mapper and reducer communicate via _stdin_ and _stdout_.
+
+The `$ hadoop jar ... -file ... -mapper ... -file ... -reducer ... -input ... -output ... ` is basically the unix command `$ mapper.py < inputfile | reducer.py > output.py`, which you should use to test your mapper and reducer.
 
 ## h5 file format
 Python is **NOT** recommended for use in map/reduce jobs for hadoop on .h5 files.  
