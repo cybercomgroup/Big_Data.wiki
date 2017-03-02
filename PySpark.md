@@ -17,9 +17,9 @@ Action functions are: take(), reduce(), saveAsTextFile(), collect()
 ## Map/Filter/Reduce
   
 All of these functions can be applied to the standard Spark rdd files, and as any other code that's part of a Spark job their workload will be distributed on the hadoop cluster. The functions that are applied by either of the functions can be written either as lambda or explicit, named functions:
-`rdd.map(lambda line: line.split(','))
-def splitter(line, chartosplit):
-\treturn line.split(chartosplit)
+`rdd.map(lambda line: line.split(','))  
+def splitter(line, chartosplit):  
+return line.split(chartosplit)  
 rdd.map(lambda line: splitter(line, ','))`
   
 ## How to use it
