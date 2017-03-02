@@ -14,8 +14,14 @@ Action functions are: take(), reduce(), saveAsTextFile(), collect()
   
 **Any code ran as part of a PySpark job will be distributed on the hadoop cluster**. For this reason the map, filter and reduce functions are not the actual windows toward distributing the workload, but simply methods for applying a function to all items in a file or object.
   
-## Map/Reduce
-
+## Map/Filter/Reduce
+  
+All of these functions can be applied to the standard Spark rdd files, and as any other code that's part of a Spark job their workload will be distributed on the hadoop cluster. The functions that are applied by either of the functions can be written either as lambda or explicit, named functions:
+`rdd.map(lambda line: line.split(','))
+def splitter(line, chartosplit):
+\treturn line.split(chartosplit)
+rdd.map(lambda line: splitter(line, ','))`
+  
 ## How to use it
 
 PySpark is very easy to use and what we recommend when accessing data on _HDFS_, writings to HDFS, and MapReduce jobs.
