@@ -1,11 +1,24 @@
 # Python for Cloudera
 
 ## Installing Anaconda
+
+### Installing Anaconda on a local system.
 Anaconda is a collection of python modules to easily analyse data.
 
 Installing Anaconda is very simple, just follow [this](https://docs.continuum.io/anaconda/install#linux-install) link for installing on Ubuntu and it should work just fine.
 
 Just beware that the `$ python` command starts a python 3.x shell and not a python 2.7.x shell.
+
+### Installing Anaconda on a cluster.
+To be able to use anaconda libraries in e.g. mapreduce jobs, anaconda needs to be installed on every node, in the same place. Fortunately this is easy in Cloudera.
+
+Before installing Anaconda on a cluster, it requires that the cluster use parcels, not packages.
+If you used one of the QuickStart VM images from cloudera, there should be a desktop icon saying _Migrate to Parcels_, pressing that will start migrating the cluster.
+
+If you did not use the QuickStart VM and have your cluster set up as depending on packages. Please read the cloudera [documentation](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/cm_ig_migrating_packages_to_parcels.html) on migrating a cluster.
+
+[This blogpost](http://blog.cloudera.com/blog/2016/02/making-python-on-apache-hadoop-easier-with-anaconda-and-cdh/) on cloudera is a very easy tutorial on how to install the Anaconda parcel.
+
 
 ## ~~Installing Pydoop~~
 ~~Pydoop is a module in python to easily access the Hadoop Distributed File System and create Map Reduce-jobs.~~
