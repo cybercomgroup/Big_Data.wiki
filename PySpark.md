@@ -36,6 +36,7 @@ rdd = sc.textFile("hdfs:///hadoop_user/file.txt")
 ```
 This a code sample of how to set up a simple PySpark job and loading a file from HDFS. The file is in the RDD format when you read it using the spark context, and you need to handle it accordingly.
 
-You can then run your script as a spark job using: ```$ PYSPARK_PYTHON=/opt/cloudera/parcels/Anaconda/bin/python spark-submit <file>.py```. 
+You can then run your script as a spark job using: 
+```$ PYSPARK_PYTHON=/opt/cloudera/parcels/Anaconda/bin/python spark-submit <file>.py```. 
 
  
