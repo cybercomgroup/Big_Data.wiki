@@ -1,7 +1,7 @@
 # The Cloudera platform
 
 ## Installation
-There several ways of installing Cloudera. Using the Cloudera Manager, manually and using a QuickStart VM from Cloudera.
+There are several ways of installing Cloudera. Using the Cloudera Manager, manually and using a QuickStart VM from Cloudera.
 
 ### QuickStart VM
 Using one of clouderas quickstart vm images is probably the easiest way of installing and testing cloudera. Install VMware Player or VirtualBox on your machine, then download the corresponding image from
