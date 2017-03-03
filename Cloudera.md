@@ -32,8 +32,10 @@ If you are however interested, even against our recommendation, the [cloudera do
 ### [pySpark](https://github.com/cybercomgroup/Big_Data/wiki/pySpark)
 
 ## Datasets
-### [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
-### [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset)
+
+We have looked into and analyzed two datasets. Information about them and our results can be find under its corresponding link.
+* [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
+* [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset)
 
 ## Machine learning
 ### [Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
