@@ -21,7 +21,9 @@ Cloudera also supports using docker. Please read [this docker guide](https://git
 
 
 ### Pseudo-distributed mode
+It is possible to install CDH, without the cloudera manager in pseudo-distributed mode. This basically means that JVM:s are created to act as nodes in a cluster. The process of installing in pseudo distributed mode is not recommended. It takes a very long time with many files to manually configure and it's also not guaranteed it will work. Another disadvantage is that you will not get the Cloudera Manager, which is a great tool for managing your cluster.
 
+If you are however interested, even against our recommendation, the [cloudera documentation for installing CDH in pseudo distributed mode](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/cdh_qs_cdh5_pseudo.html) is a good place to start. You will however need to look for solutions to issues etc in other parts of the internet. The cloudera community forum should suffice. 
 
 
 ## Cloudera Tools
