@@ -32,9 +32,6 @@ You should consider [installing Anaconda](https://github.com/cybercomgroup/Big_D
 #### Cloudera using Docker
 Cloudera also supports using docker. Please read [this docker guide](https://github.com/cybercomgroup/Big_Data/wiki/Docker) to install and use docker. __We recommend that you do not use docker. It might be easy to install, but there are no real good way of saving your progress.__
 
-### Cloudera Manager
-_TO DO_
-
 ### Pseudo-distributed mode
 It is possible to install CDH, without the cloudera manager in pseudo-distributed mode. This basically means that JVM:s are created to act as nodes in a cluster. The process of installing in pseudo distributed mode is not recommended. It takes a very long time with many files to manually configure and it's also not guaranteed it will work. Another disadvantage is that you will not get the Cloudera Manager, which is a great tool for managing your cluster.
 
