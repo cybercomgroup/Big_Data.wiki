@@ -12,7 +12,7 @@ We have looked into and analyzed two datasets. Information about them and our re
 * [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset)
 
 ### Machine learning
-[Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
+[Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)  
 [K-Nearest Neighbor](https://github.com/cybercomgroup/Big_Data/wiki/K-Nearest Neighbor)
 
 ## Installation
