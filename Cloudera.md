@@ -1,20 +1,19 @@
 # The Cloudera platform
 
 ## Navigation
-## Cloudera Tools
-### [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
-### [Python](https://github.com/cybercomgroup/Big_Data/wiki/Python)  
-### [pySpark](https://github.com/cybercomgroup/Big_Data/wiki/pySpark)
+### Cloudera Tools
+[Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive)
+[Python](https://github.com/cybercomgroup/Big_Data/wiki/Python)  
+[pySpark](https://github.com/cybercomgroup/Big_Data/wiki/pySpark)
 
-## Datasets
-
+### Datasets
 We have looked into and analyzed two datasets. Information about them and our results can be find under its corresponding link.
 * [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)
 * [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset)
 
-## Machine learning
-### [Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
-### [K-Nearest Neighbor](https://github.com/cybercomgroup/Big_Data/wiki/K-Nearest Neighbor)
+### Machine learning
+[Support Vector Machine(SVM)](https://github.com/cybercomgroup/Big_Data/wiki/SVM)
+[K-Nearest Neighbor](https://github.com/cybercomgroup/Big_Data/wiki/K-Nearest Neighbor)
 
 ## Installation
 There are several ways of installing Cloudera. Using the Cloudera Manager, manually and using a QuickStart VM from Cloudera.
