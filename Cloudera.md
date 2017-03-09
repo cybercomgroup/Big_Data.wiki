@@ -7,7 +7,7 @@
 [pySpark](https://github.com/cybercomgroup/Big_Data/wiki/pySpark)
 
 ### Datasets
-We have looked into and analyzed two datasets. Information about them and our results can be find under its corresponding link.
+We have looked into and analyzed two datasets. Information about them and our results can be find under its corresponding link.  
 [Titanic](https://github.com/cybercomgroup/Big_Data/wiki/Titanic)  
 [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset)
 
