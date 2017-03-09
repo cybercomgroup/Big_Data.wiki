@@ -5,6 +5,8 @@
 * [Hive](https://github.com/cybercomgroup/Big_Data/wiki/Hive) - Sql like syntax for writing MapReduce jobs.
 * [HBase](https://github.com/cybercomgroup/Big_Data/wiki/HBase) - Database storage and querying in HDFS.
 * [Oozie](https://github.com/cybercomgroup/Big_Data/wiki/Oozie) - Workflow management and scheduling tool.
+* [Titanic Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Titanic) - Open Source Dataset
+* [Million Song Dataset](https://github.com/cybercomgroup/Big_Data/wiki/Million Song Dataset) - Open Source Dataset
 
 # Setup
 **Note that most of these instructions for installing IBM Open Platform are based on [this](http://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.install.doc/doc/installing_icnav.html) documentation, there are some modifications to simplify the steps.**
